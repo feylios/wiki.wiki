@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "Phelia.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "Phelia"
             }
           },
           {
@@ -35,8 +35,7 @@
               "title": "Phelia"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -188,7 +187,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e0441fbb513268d7",
+  "active": "c3606330799a6663",
   "lastOpenFiles": [
     "Welcome.md",
     "Phelia.md"
